@@ -1,0 +1,165 @@
+[
+  {
+    "id": "rule_bilibili",
+    "appName": "哔哩哔哩",
+    "packageName": "tv.danmaku.bili",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [
+      "tv.danmaku.bili:id/count_down",
+      "tv.danmaku.bili:id/skip"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "rule_weibo",
+    "appName": "微博",
+    "packageName": "com.sina.weibo",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [
+      "com.sina.weibo:id/btn_skip"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "rule_taobao",
+    "appName": "淘宝",
+    "packageName": "com.taobao.taobao",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [],
+    "enabled": true
+  },
+  {
+    "id": "rule_jd",
+    "appName": "京东",
+    "packageName": "com.jingdong.app.mall",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [],
+    "enabled": true
+  },
+  {
+    "id": "rule_netease_music",
+    "appName": "网易云音乐",
+    "packageName": "com.netease.cloudmusic",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [
+      "com.netease.cloudmusic:id/skipBtn"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "rule_zhihu",
+    "appName": "知乎",
+    "packageName": "com.zhihu.android",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [
+      "com.zhihu.android:id/btn_skip"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "rule_xiaohongshu",
+    "appName": "小红书",
+    "packageName": "com.xingin.xhs",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [],
+    "enabled": true
+  },
+  {
+    "id": "rule_douyin",
+    "appName": "抖音",
+    "packageName": "com.ss.android.ugc.aweme",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [],
+    "enabled": true
+  },
+  {
+    "id": "rule_kuaishou",
+    "appName": "快手",
+    "packageName": "com.smile.gifmaker",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [],
+    "enabled": true
+  },
+  {
+    "id": "rule_baidu",
+    "appName": "百度",
+    "packageName": "com.baidu.searchbox",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [],
+    "enabled": true
+  },
+  {
+    "id": "rule_amap",
+    "appName": "高德地图",
+    "packageName": "com.autonavi.minimap",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [],
+    "enabled": true
+  },
+  {
+    "id": "rule_meituan",
+    "appName": "美团",
+    "packageName": "com.sankuai.meituan",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [],
+    "enabled": true
+  },
+  {
+    "id": "rule_pdd",
+    "appName": "拼多多",
+    "packageName": "com.xunmeng.pinduoduo",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [],
+    "enabled": true
+  },
+  {
+    "id": "rule_qqmusic",
+    "appName": "QQ音乐",
+    "packageName": "com.tencent.qqmusic",
+    "keywords": [
+      "跳过",
+      "跳过广告"
+    ],
+    "viewIds": [],
+    "enabled": true
+  }
+]

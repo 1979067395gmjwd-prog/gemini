@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">净界跳广告</string>
+    <string name="accessibility_service_label">净界跳广告 · 开屏跳过服务</string>
+    <string name="accessibility_service_description">仅在本地识别开屏广告“跳过”按钮并执行点击，不收集、不上传任何屏幕或个人数据。</string>
+    <string name="title_rules">规则管理</string>
+    <string name="notification_channel_name">后台保活常驻通知</string>
+    <string name="notification_channel_desc">维持开屏跳过服务在后台稳定运行</string>
+</resources>

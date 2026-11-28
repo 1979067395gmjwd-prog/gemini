@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_floating_pill"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="14dp"
+    android:paddingVertical="8dp">
+
+    <ImageView
+        android:id="@+id/ivFloatingDrag"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:contentDescription="拖动"
+        android:src="@drawable/ic_gemini_star" />
+
+    <TextView
+        android:id="@+id/btnCaptureNode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="2dp"
+        android:text="采集控件"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="14dp"
+        android:layout_marginHorizontal="6dp"
+        android:background="#40FFFFFF" />
+
+    <TextView
+        android:id="@+id/btnCloseFloating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="4dp"
+        android:paddingVertical="2dp"
+        android:text="关闭"
+        android:textColor="#CBD5E1"
+        android:textSize="12sp" />
+</LinearLayout>
